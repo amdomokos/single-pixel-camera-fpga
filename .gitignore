@@ -1,0 +1,5 @@
+﻿
+# LTspice generated files
+analog/**/*.raw
+analog/**/*.net
+analog/**/*.log
